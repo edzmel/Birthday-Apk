@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Buddy Application</string>
+    <string name="add_friend">Add Friend</string>
+    <string name="edit_friend">Edit Friend</string>
+    <string name="friend_details">Friend Details</string>
+    <string name="reports">Reports</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="search">Search</string>
+    <string name="send_wish">Send Birthday Wish</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="toggle_dark_mode">Toggle Dark Mode</string>
+</resources>
